@@ -1,0 +1,78 @@
+/* ===== Tema publik TPQ Al-Ikhlas (navy + emas) ===== */
+
+/* font biasa */
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/400.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/700.css");
+
+body { background: #F3F5FA; color: #192338; font-family: 'Source Sans 3', system-ui, -apple-system, "Segoe UI", sans-serif; }
+h1, h2, h3, h4, h5 { font-weight: 600; color: #0F1A30; }
+
+/* Menu atas */
+.nav-publik { background: linear-gradient(135deg, #0F1A30, #1E2E4F); border-bottom: 3px solid #C9A66B; }
+.nav-publik .navbar-brand { display: flex; align-items: center; gap: 10px; color: #E8D3A2; font-weight: 600; font-size: 1.3rem; }
+.nav-publik .navbar-brand img { height: 36px; filter: brightness(0) invert(72%) sepia(38%) saturate(560%) hue-rotate(358deg) brightness(95%); }
+.nav-publik .nav-link { color: #D9E1F1; padding: .5rem .9rem; }
+.nav-publik .nav-link:hover { color: #E8D3A2; }
+.nav-publik .nav-link.active { color: #E8D3A2; border-bottom: 2px solid #C9A66B; }
+.nav-publik .navbar-toggler { border-color: #C9A66B; }
+.nav-publik .navbar-toggler-icon { filter: invert(1); }
+.btn-emas { background: linear-gradient(135deg, #E8D3A2, #C9A66B, #B88E4A); color: #0F1A30; border: 0; font-weight: 600; }
+.btn-emas:hover { color: #0F1A30; filter: brightness(1.06); }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, #0F1A30 0%, #1E2E4F 60%, #31487A 100%); color: #fff; padding: 80px 0; border-bottom: 3px solid #C9A66B; }
+.hero h1 { color: #fff; font-size: 2.6rem; }
+.hero h1 span { color: #E8D3A2; }
+.hero p { color: #D9E1F1; max-width: 560px; }
+
+/* Judul bagian */
+.judul-bagian { text-align: center; margin: 56px 0 28px; }
+.judul-bagian h2 { margin-bottom: 8px; }
+.judul-bagian .garis { width: 64px; height: 3px; background: linear-gradient(90deg, #E8D3A2, #B88E4A); margin: 0 auto; border-radius: 3px; }
+
+/* Kartu */
+.kartu { background: #fff; border: 0; border-top: 3px solid #C9A66B; border-radius: 14px; box-shadow: 0 4px 18px rgba(15,26,48,.08); height: 100%; }
+.kartu .tgl { display: inline-block; background: #192338; color: #E8D3A2; border-radius: 10px; padding: 6px 12px; font-weight: 600; font-size: .9rem; }
+.foto-bulat { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 3px solid #C9A66B; }
+.foto-kosong { width: 110px; height: 110px; border-radius: 50%; background: #192338; color: #E8D3A2; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 2.4rem; border: 3px solid #C9A66B; margin: 0 auto; }
+
+/* Footer */
+.footer-publik { background: #0F1A30; color: #D9E1F1; border-top: 3px solid #C9A66B; padding: 28px 0; margin-top: 64px; }
+.footer-publik strong { color: #E8D3A2; font-weight: 600; }
+
+/* Judul halaman dalam */
+.hero-kecil { background: linear-gradient(135deg, #0F1A30, #1E2E4F); color: #fff; padding: 44px 0; border-bottom: 3px solid #C9A66B; }
+.hero-kecil h1 { color: #E8D3A2; margin: 0; font-size: 2rem; }
+
+/* Galeri */
+.foto-galeri { height: 200px; object-fit: cover; border-radius: 14px 14px 0 0; width: 100%; }
+
+/* ===== Halaman Profil (versi lengkap) ===== */
+.hero-c { background: linear-gradient(135deg, #0F1A30, #1E2E4F 60%, #31487A); color: #fff; padding: 54px 0; border-bottom: 3px solid #C9A66B; }
+.hero-c .crumb { color: #D9E1F1; font-size: .85rem; }
+.hero-c h1 { color: #E8D3A2; font-size: 2.4rem; margin: 6px 0 8px; }
+.hero-c p { color: #D9E1F1; margin: 0; }
+
+.lbl2 { color: #B88E4A; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; text-align: center; margin-top: 56px; }
+.jdl { text-align: center; margin: 4px 0 6px; font-size: 1.9rem; }
+.gr { width: 64px; height: 3px; background: linear-gradient(90deg, #E8D3A2, #B88E4A); margin: 0 auto 28px; border-radius: 3px; }
+
+.potret { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #C9A66B; }
+.foto2 { width: 100%; max-width: 220px; border-radius: 14px; border: 3px solid #C9A66B; }
+
+.visi { background: linear-gradient(135deg, #0F1A30, #1E2E4F); color: #fff; border-radius: 14px; border-top: 3px solid #C9A66B; padding: 36px; text-align: center; }
+.visi .lbl { color: #E8D3A2; font-size: .8rem; letter-spacing: .15em; text-transform: uppercase; }
+.visi p { font-weight: 600; font-size: 1.4rem; margin: 10px 0 0; color: #fff; }
+
+.misi { background: #fff; border-top: 3px solid #C9A66B; border-radius: 14px; box-shadow: 0 4px 18px rgba(15,26,48,.08); padding: 22px; height: 100%; }
+.misi .no, .misi .ic { width: 42px; height: 42px; border-radius: 50%; background: #192338; color: #E8D3A2; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 1.1rem; margin-bottom: 10px; }
+
+.tag { display: inline-block; background: #192338; color: #E8D3A2; border-radius: 30px; padding: 8px 20px; margin: 4px; font-weight: 600; }
+
+.stat { background: #fff; border-top: 3px solid #C9A66B; border-radius: 14px; box-shadow: 0 4px 18px rgba(15,26,48,.08); text-align: center; padding: 22px; }
+.stat b { display: block; font-weight: 600; font-size: 2.2rem; color: #192338; }
+.stat span { color: #6B7A99; font-size: .9rem; }
+
+.cta { background: linear-gradient(135deg, #0F1A30, #1E2E4F); border-radius: 14px; border-top: 3px solid #C9A66B; padding: 38px; text-align: center; color: #fff; }
+.cta h4 { color: #E8D3A2; }

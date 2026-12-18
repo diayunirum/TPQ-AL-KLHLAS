@@ -1,0 +1,112 @@
+/* =========================================
+   Tema TPQ Al-Ikhlas: navy + emas
+   untuk AdminLTE 4
+   ========================================= */
+
+/* font biasa (sama seperti bawaan AdminLTE) */
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/400.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/600.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5/700.css");
+
+body, .app-wrapper { font-family: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+h1, h2, h3, h4, h5, h6 { font-weight: 600; }
+
+/* tulisan yang dulu diberi Georgia lewat style="" dikembalikan ke font biasa */
+[style*="Georgia"] { font-family: inherit !important; font-weight: 600; }
+
+body, .bg-body-tertiary { background: #F3F5FA !important; }
+a { color: #31487A; }
+
+.garis-emas {
+  width: 50px; height: 2px;
+  background: linear-gradient(135deg, #E8D3A2, #B88E4A);
+}
+
+/* ---------- Sidebar ---------- */
+.app-sidebar { background: linear-gradient(180deg, #0F1A30, #192338) !important; }
+.app-sidebar .sidebar-brand { border-bottom: 1px solid rgba(201,166,107,.28); }
+.sidebar-brand .brand-link {
+  display: flex; align-items: center; gap: 10px;
+  color: #fff !important; font-weight: 600; line-height: 1.05;
+}
+.sidebar-brand .brand-link img { width: 36px; filter: brightness(0) invert(1); }
+.sidebar-menu .nav-link { border-radius: 12px; color: #9FAECB !important; }
+.sidebar-menu .nav-link:hover { background: rgba(255,255,255,.05) !important; color: #fff !important; }
+.sidebar-menu .nav-link.active {
+  background: rgba(255,255,255,.07) !important; color: #fff !important;
+  font-weight: bold; box-shadow: inset 3px 0 0 #C9A66B;
+}
+.sidebar-menu .nav-link.active i { color: #E8D3A2; }
+
+/* ---------- Header ---------- */
+.app-header { background: #fff !important; }
+.app-content-header h3 { font-weight: 600; }
+
+/* ---------- Jarak kartu (biar tidak menempel) ---------- */
+.app-wrapper .card:not([class*="mb-"]) { margin-bottom: 1.25rem; }
+.app-wrapper .info-box:not([class*="mb-"]) { margin-bottom: 1.25rem; }
+.app-wrapper .callout { margin-top: 1.25rem; margin-bottom: 1.25rem; }
+
+/* ---------- Kotak angka (info-box bawaan AdminLTE, hanya diberi warna kita) ---------- */
+.info-box .info-box-icon { color: #fff; }
+.info-box .ikon-navy { background: #192338; }
+.info-box .ikon-biru { background: #31487A; }
+.info-box .ikon-emas { background: #B88E4A; }
+.info-box .ikon-merah { background: #C0485A; }
+
+/* ---------- Tombol & badge ---------- */
+.btn-primary {
+  --bs-btn-bg: #31487A; --bs-btn-border-color: #31487A;
+  --bs-btn-hover-bg: #192338; --bs-btn-hover-border-color: #192338;
+  --bs-btn-active-bg: #192338; --bs-btn-active-border-color: #192338;
+}
+.btn-navy { background: #192338; border: 1px solid #192338; color: #fff; }
+.btn-navy:hover, .btn-navy:focus { background: #31487A; border-color: #31487A; color: #fff; }
+.text-bg-warning { background: #F6EBD3 !important; color: #7A5A12 !important; }
+.text-bg-success { background: #E3EAF6 !important; color: #31487A !important; }
+
+/* ---------- Banner sambutan (dashboard) ---------- */
+.banner {
+  color: #fff; border-radius: 20px; padding: 26px 30px; margin-bottom: 18px;
+  background: radial-gradient(700px 300px at 85% 0%, #31487A 0%, rgba(49,72,122,0) 60%),
+              linear-gradient(160deg, #0F1A30, #192338 50%, #1E2E4F);
+}
+.banner h2 { font-weight: 600; font-size: 26px; margin-bottom: 6px; }
+.banner p { color: #B8C4DC; font-size: 14px; margin: 0; }
+.banner .garis-emas { margin-top: 12px; }
+
+/* ---------- Halaman login & daftar (kartu polos) ---------- */
+body.auth-page {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 30px;
+}
+.auth-box { width: 100%; max-width: 380px; }
+.auth-judul { text-decoration: none; color: #192338; display: inline-block; }
+.auth-judul:hover { color: #192338; }
+.auth-judul img { width: 56px; filter: brightness(0); opacity: .85; }
+.auth-judul h4 { color: #192338; }
+
+/* ---------- Tab filter (halaman Akun) ---------- */
+.nav-pills .nav-link { color: #31487A; border-radius: 20px; }
+.nav-pills .nav-link.active { background: #192338; color: #fff; }
+.nav-pills .badge { margin-left: 4px; }
+
+/* ---------- Form lebih rapi ---------- */
+.app-content .form-label {
+  color: #31487A;
+  font-weight: 600;
+  margin-bottom: .35rem;
+}
+.app-content .form-control,
+.app-content .form-select {
+  border-radius: 10px;
+}
+.app-content .form-text {
+  color: #6B7891;
+}
+.app-content .card-body form .btn {
+  border-radius: 10px;
+}
+/* tombol emas untuk aksi tambah */
+.btn-emas { background: linear-gradient(135deg, #E8D3A2, #C9A66B, #B88E4A); color: #0F1A30; border: 0; font-weight: 600; }
+.btn-emas:hover, .btn-emas:focus { color: #0F1A30; filter: brightness(1.06); }
+
